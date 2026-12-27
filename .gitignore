@@ -1,0 +1,8 @@
+.DS_Store
+*.mp4
+*.mov
+*.icns
+*.app/
+.build/
+DerivedData/
+*.zip
